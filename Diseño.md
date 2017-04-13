@@ -1,1 +1,0 @@
-conformacion de la app
